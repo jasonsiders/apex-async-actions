@@ -44,13 +44,16 @@
 		"ws": "^8.23.3",
 		"form-data": "^4.0.6",
 		"postcss": "^8.5.25",
-		"brace-expansion": "^5.0.12",
 		"js-yaml": "^5.1.0",
 		"vite": "^7.3.4",
-		"@typescript-eslint/eslint-plugin": "^8.62.0",
-		"@typescript-eslint/parser": "^8.62.0",
-		"@typescript-eslint/type-utils": "^8.62.0",
-		"@typescript-eslint/typescript-estree": "^8.62.0",
-		"@typescript-eslint/utils": "^8.62.0"
+		"@typescript-eslint/eslint-plugin": "^8.73.0",
+		"@typescript-eslint/parser": "^8.73.0",
+		"@typescript-eslint/type-utils": "^8.73.0",
+		"@typescript-eslint/typescript-estree": "^8.73.0",
+		"@typescript-eslint/utils": "^8.73.0",
+		"@lwc/eslint-plugin-lwc": {
+			".": "$@lwc/eslint-plugin-lwc",
+			"minimatch": "^11.0.8"
+		}
 	}
 }
